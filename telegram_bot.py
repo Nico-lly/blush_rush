@@ -25,6 +25,7 @@ def send_message(text: str) -> dict:
     payload = {
         "chat_id": TELEGRAM_CHANNEL_ID,
         "text": text,
+        "parse_mode": "HTML"
     }
 
     response = requests.post(url, json=payload)
